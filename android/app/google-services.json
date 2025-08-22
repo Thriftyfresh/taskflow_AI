@@ -22,6 +22,14 @@
           }
         },
         {
+          "client_id": "994495544268-h1hiaf5snoo6ce1f659nbfvljocn3r0p.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.codehub.taskflow_ai",
+            "certificate_hash": "4c84268a1fb2f06a4f4814a322931ac443bec6a4"
+          }
+        },
+        {
           "client_id": "994495544268-tijtkim8mu4sedsdoj3e27mpvq5ad05h.apps.googleusercontent.com",
           "client_type": 3
         }
